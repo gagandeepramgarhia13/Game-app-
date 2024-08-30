@@ -3,8 +3,7 @@ import Image from 'next/image'
 const HomePage = () => {
   return (
 
-    // bg-[url("/homePage/homeBG.jpg")] rounded-[0px_0px_150px_150px] baad ch set krna eh
-    <section className='bg-black bg-no-repeat	bg-cover bg-center rounded-[0px_0px_150px_150px] h-[900px] flex items-center justify-center '>
+    <section className='bg-[url("/homePage/homeBG.jpg")] bg-no-repeat	bg-cover bg-center rounded-[0px_0px_150px_150px] h-[900px] flex items-center justify-center '>
       <div className='max-w-[1280px]  mx-auto flex items-center pb-[50px] '>
 
         {/* left div */}
@@ -23,7 +22,7 @@ const HomePage = () => {
 
         {/* right div  */}
         <div className='w-[50%] flex justify-end '>
-          <div className='absolute rounded-[25px] bg-blueColor text-[22px] font-bold py-[4px] px-[15px] top-[197px] right-[105px] '>$22</div>
+          <div className='absolute rounded-[25px] bg-blueColor text-[22px] font-bold py-[4px] px-[15px] top-[197px] right-[231px] '>$22</div>
           <Image
             src="/homePage/banner-image.jpg"
             alt="hero image"
@@ -32,7 +31,7 @@ const HomePage = () => {
             objectFit="cover"
             className='rounded-[25px] '
           />
-          <div className='absolute top-[625px] right-[435px] rounded-full bg-orangeColor text-[28px] font-bold w-[100px] h-[100px] text-center leading-[100px]  '>-40%</div>
+          <div className='absolute top-[625px] right-[555px] rounded-full bg-orangeColor text-[28px] font-bold w-[100px] h-[100px] text-center leading-[100px]  '>-40%</div>
 
         </div>
       </div>

@@ -23,7 +23,6 @@
 
 body {
   color: rgb(var(--foreground-rgb));
-  background-color: rgb(74, 74, 74);
 }
 
 @layer utilities {
